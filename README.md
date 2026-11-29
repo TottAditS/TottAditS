@@ -32,9 +32,9 @@ Before moving into AI, I completed a Bachelor's in Game Application and Technolo
 
 <table>
   <tr>
-    <th width="333px" align="center">Agent Zero</th>
-    <th width="333px" align="center">Explainable GeoAI</th>
-    <th width="333px" align="center">GraphSQL Hybrid Router</th>
+    <th width="340px" align="center">Agent Zero</th>
+    <th width="340px" align="center">Explainable GeoAI</th>
+    <th width="340px" align="center">GraphSQL Hybrid Router</th>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/TottAditS/AgentZero"><img src="https://github.com/user-attachments/assets/ce7153e6-92eb-46a6-b507-adeabe3c00db" width="100%" height="200"/></a></td>
@@ -47,9 +47,9 @@ Before moving into AI, I completed a Bachelor's in Game Application and Technolo
     <td align="center"><sub>SQLite vs Neo4j benchmark</sub></td>
   </tr>
   <tr>
-    <th width="333px" align="center">BISINDO Recognition</th>
-    <th width="333px" align="center">Determined Path</th>
-    <th width="333px" align="center">TaskForce</th>
+    <th width="340px" align="center">BISINDO Recognition</th>
+    <th width="340px" align="center">Determined Path</th>
+    <th width="340px" align="center">TaskForce</th>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/TottAditS/CNN-LSTM_BISINDO_Android"><img src="SS.png" width="100%" height="200"/></a></td>
