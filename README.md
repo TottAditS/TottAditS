@@ -34,7 +34,7 @@ Before moving into AI, I completed a Bachelor's in Game Application and Technolo
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/AgentZero"><img src="https://github.com/user-attachments/assets/ce7153e6-92eb-46a6-b507-adeabe3c00db" width="260" height="170"/></a>
-      <br/><b>Agent Zero</b><br/><sub>Serious game, basis of a Springer paper</sub>
+      <br/><b>Agent Zero</b><br/><sub>Serious game · Springer paper</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/GeoSuitability_AI_Analytics"><img src="https://raw.githubusercontent.com/TottAditS/GeoSuitability_AI_Analytics/main/scripts/modeling/figures/m03_shap_beeswarm_rice.png" width="260" height="170"/></a>
@@ -42,21 +42,21 @@ Before moving into AI, I completed a Bachelor's in Game Application and Technolo
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/GraphSQLHybrid_Router"><img src="https://raw.githubusercontent.com/TottAditS/GraphSQLHybrid_Router/main/docs/visualisasi/01_benchmark_waktu.png" width="260" height="170"/></a>
-      <br/><b>GraphSQL Hybrid Router</b><br/><sub>SQLite vs Neo4j query benchmark</sub>
+      <br/><b>GraphSQL Hybrid Router</b><br/><sub>SQLite vs Neo4j benchmark</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/CNN-LSTM_BISINDO_Android"><img src="SS.png" width="260" height="170"/></a>
-      <br/><b>BISINDO Recognition</b><br/><sub>MediaPipe hand landmark extraction</sub>
+      <br/><b>BISINDO Recognition</b><br/><sub>Real-time sign recognition</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/Determined-Path"><img src="https://github.com/user-attachments/assets/368b679d-9c6e-4e50-82e0-234d88b9b238" width="260" height="170"/></a>
-      <br/><b>Determined Path</b><br/><sub>Bus-driving simulation, IGI Showcase &amp; GameToday</sub>
+      <br/><b>Determined Path</b><br/><sub>Bus-driving simulation</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/TottAditS/TaskForce"><img src="https://github.com/user-attachments/assets/3e28ab86-c8b3-4af8-98ea-c592e19ae2f5" width="260" height="170"/></a>
-      <br/><b>TaskForce</b><br/><sub>Physics-based flight simulation in Unity</sub>
+      <br/><b>TaskForce</b><br/><sub>Physics-based flight simulation</sub>
     </td>
   </tr>
 </table>
