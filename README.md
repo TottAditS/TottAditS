@@ -32,32 +32,34 @@ Before moving into AI, I completed a Bachelor's in Game Application and Technolo
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/AgentZero"><img src="https://github.com/user-attachments/assets/ce7153e6-92eb-46a6-b507-adeabe3c00db" width="260" height="170"/></a>
-      <br/><b>Agent Zero</b><br/><sub>Serious game · Springer paper</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/GeoSuitability_AI_Analytics"><img src="https://raw.githubusercontent.com/TottAditS/GeoSuitability_AI_Analytics/main/scripts/modeling/figures/m03_shap_beeswarm_rice.png" width="260" height="170"/></a>
-      <br/><b>Explainable GeoAI</b><br/><sub>SHAP feature attribution</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/GraphSQLHybrid_Router"><img src="https://raw.githubusercontent.com/TottAditS/GraphSQLHybrid_Router/main/docs/visualisasi/01_benchmark_waktu.png" width="260" height="170"/></a>
-      <br/><b>GraphSQL Hybrid Router</b><br/><sub>SQLite vs Neo4j benchmark</sub>
-    </td>
+    <th width="333px" align="center">Agent Zero</th>
+    <th width="333px" align="center">Explainable GeoAI</th>
+    <th width="333px" align="center">GraphSQL Hybrid Router</th>
   </tr>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/CNN-LSTM_BISINDO_Android"><img src="SS.png" width="260" height="170"/></a>
-      <br/><b>BISINDO Recognition</b><br/><sub>Real-time sign recognition</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/Determined-Path"><img src="https://github.com/user-attachments/assets/368b679d-9c6e-4e50-82e0-234d88b9b238" width="260" height="170"/></a>
-      <br/><b>Determined Path</b><br/><sub>Bus-driving simulation</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/TottAditS/TaskForce"><img src="https://github.com/user-attachments/assets/3e28ab86-c8b3-4af8-98ea-c592e19ae2f5" width="260" height="170"/></a>
-      <br/><b>TaskForce</b><br/><sub>Physics-based flight simulation</sub>
-    </td>
+    <td align="center"><a href="https://github.com/TottAditS/AgentZero"><img src="https://github.com/user-attachments/assets/ce7153e6-92eb-46a6-b507-adeabe3c00db" width="100%" height="200"/></a></td>
+    <td align="center"><a href="https://github.com/TottAditS/GeoSuitability_AI_Analytics"><img src="https://raw.githubusercontent.com/TottAditS/GeoSuitability_AI_Analytics/main/scripts/modeling/figures/m03_shap_beeswarm_rice.png" width="100%" height="200"/></a></td>
+    <td align="center"><a href="https://github.com/TottAditS/GraphSQLHybrid_Router"><img src="https://raw.githubusercontent.com/TottAditS/GraphSQLHybrid_Router/main/docs/visualisasi/01_benchmark_waktu.png" width="100%" height="200"/></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Serious game · Springer paper</sub></td>
+    <td align="center"><sub>SHAP feature attribution</sub></td>
+    <td align="center"><sub>SQLite vs Neo4j benchmark</sub></td>
+  </tr>
+  <tr>
+    <th width="333px" align="center">BISINDO Recognition</th>
+    <th width="333px" align="center">Determined Path</th>
+    <th width="333px" align="center">TaskForce</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/TottAditS/CNN-LSTM_BISINDO_Android"><img src="SS.png" width="100%" height="200"/></a></td>
+    <td align="center"><a href="https://github.com/TottAditS/Determined-Path"><img src="https://github.com/user-attachments/assets/368b679d-9c6e-4e50-82e0-234d88b9b238" width="100%" height="200"/></a></td>
+    <td align="center"><a href="https://github.com/TottAditS/TaskForce"><img src="https://github.com/user-attachments/assets/3e28ab86-c8b3-4af8-98ea-c592e19ae2f5" width="100%" height="200"/></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Real-time sign recognition</sub></td>
+    <td align="center"><sub>Bus-driving simulation</sub></td>
+    <td align="center"><sub>Physics-based flight simulation</sub></td>
   </tr>
 </table>
 
@@ -145,8 +147,8 @@ Additional Unity and C# prototypes from my undergraduate studies, covering NavMe
 
 <table>
   <tr>
-    <th width="50%">TOADS-3D</th>
-    <th width="50%">Karantin</th>
+    <th width="500px">TOADS-3D</th>
+    <th width="500px">Karantin</th>
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/c4858ab2-0c0d-446a-949d-2cdab3ef6d35"/></td>
@@ -161,8 +163,8 @@ Additional Unity and C# prototypes from my undergraduate studies, covering NavMe
     <td align="center"><a href="https://github.com/TottAditS/Karantin">GitHub</a></td>
   </tr>
   <tr>
-    <th width="50%">Knights N Pong</th>
-    <th width="50%">SkyHigh</th>
+    <th width="500px">Knights N Pong</th>
+    <th width="500px">SkyHigh</th>
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/43632b25-c1f0-420c-a540-c50cba4eb9eb"/></td>
