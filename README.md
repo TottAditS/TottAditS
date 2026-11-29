@@ -147,12 +147,12 @@ Additional Unity and C# prototypes from my undergraduate studies, covering NavMe
 
 <table>
   <tr>
-    <th width="500px">TOADS-3D</th>
-    <th width="500px">Karantin</th>
+    <th width="510px">TOADS-3D</th>
+    <th width="510px">Karantin</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/c4858ab2-0c0d-446a-949d-2cdab3ef6d35"/></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/2dd5f93c-b87e-4c11-ab02-127332e7d6a6"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/c4858ab2-0c0d-446a-949d-2cdab3ef6d35" width="100%"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/2dd5f93c-b87e-4c11-ab02-127332e7d6a6" width="100%"/></td>
   </tr>
   <tr>
     <td valign="top">3D tank battle prototype. Responsible for all programming, including movement, game mechanics, and NavMesh-based enemy AI, as well as level design. Completed in one month.</td>
@@ -163,12 +163,12 @@ Additional Unity and C# prototypes from my undergraduate studies, covering NavMe
     <td align="center"><a href="https://github.com/TottAditS/Karantin">GitHub</a></td>
   </tr>
   <tr>
-    <th width="500px">Knights N Pong</th>
-    <th width="500px">SkyHigh</th>
+    <th width="510px">Knights N Pong</th>
+    <th width="510px">SkyHigh</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/43632b25-c1f0-420c-a540-c50cba4eb9eb"/></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/25fb6885-33a9-4da5-8e7d-aa81a691e8eb"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/43632b25-c1f0-420c-a540-c50cba4eb9eb" width="100%"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/25fb6885-33a9-4da5-8e7d-aa81a691e8eb" width="100%"/></td>
   </tr>
   <tr>
     <td valign="top">Two-player Unity minigame that adapts Pong to a medieval setting, with two knights passing a ball between them.</td>
